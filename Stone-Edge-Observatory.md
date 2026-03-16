@@ -35,7 +35,7 @@ The Stoneedge Observatory telescope data is available:
 
 Primary options for download & viewing images: 
 * Access FITS Viewer at: [stars.uchicago.edu/fitsview26](https://stars.uchicago.edu/fitsview26)
-** Note: previous years fits are viewable by changing last two digits above, e.g., 2025 is at [stars.uchicago.edu/fitsview25](https://stars.uchicago.edu/fitsview25)
+   * Note: previous years fits are viewable by changing last two digits above, e.g., 2025 is at [stars.uchicago.edu/fitsview25](https://stars.uchicago.edu/fitsview25)
 * Access the raw folder structure at: [stars.uchicago.edu/images/StoneEdge/0.5meter/2026](http://stars.uchicago.edu/images/StoneEdge/0.5meter/2026/)
 * Download entire folders:
   * Use WGET as described in [Guide to the Stars Server -> Remote Access / File Transfer](https://sites.google.com/a/starsatyerkes.net/yerkesprojects/tools/campus-server/guide-to-the-stars-server).
