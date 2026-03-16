@@ -6,13 +6,13 @@
 |    |Apr-2 | Intro to Stone Edge             | [Lect-4] |           | [Python-3: Astropy Fits](https://learn.astropy.org/tutorials/FITS-images.html)  |
 | 3  |Apr-7 | Intro to Labs and Lab1   | [Lect-5]| [Lab-1, Due Apr-21]       | [SEO Cheat Sheet](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Labs/ASTR21200_SEO_Cheat_Sheet.pdf)  |
 |    |Apr-9 | (Analysis and Help/Hack Session)|  |           | [Python-4: RGB Images](https://docs.astropy.org/en/stable/visualization/rgb.html) |
-| 4  |Apr-14| (Analysis and Help/Hack Session) | [Lect-6] | [HW-3, Due Apr-28]    | [Python-5: Gaussian Fits](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Tutorials/Distributions_ConfidenceIntervals_Gaussfit.ipynb) |
+| 4  |Apr-14| (Analysis and Help/Hack Session) | [Lect-6] | [HW-3, Due Apr-28]    | [Python-5: Gaussian Fits](h |
 |    |Apr-16 | (Analysis and Help/Hack Session) | | |           |
-| 5  |Apr-21 | Intro to Lab2, More Statistics | [Lect-7](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Lectures/2026_ASTR21200_Lecture7.pptx.pdf) | [Lab-2, Due May-6](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Labs/ASTR21200_Lab2.pdf)       | |
+| 5  |Apr-21 | Intro to Lab2, More Statistics | [Lect-7] | [Lab-2, Due May-7]     | |
 |    |Apr-23  | (Analysis and Help/Hack Session) |  |           | |
 | 6  |Apr-28  | (Analysis and Help/Hack Session) |  |           |  |
 |    |Apr-30  | (Analysis and Help/Hack Session) |  |           | |
-| 7  |May-5 | Intro to Lab 3, Project Ideas  | [Lect-8](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Lectures/2026_ASTR21200_Lab3_projects.pdf) |  Lab-3, Due Friday May-23     | |
+| 7  |May-5 | Intro to Lab 3, Project Ideas  | [Lect-8] |  Lab-3, Due Friday May-23     | |
 |    |May-7 | (Analysis and Help/Hack Session)    |  |           | |
 | 8  |May-12 | (Analysis and Help/Hack Session) |  |           | |
 |    |May-14 | (Analysis and Help/Hack Session)    |  |           | |
