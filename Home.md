@@ -10,7 +10,8 @@ Instructor:
 * Office: Eckhardt Research Center (ERC) 589
 
 TAs:
- * TBD
+ * Eva Schultz
+ * Will Rehmus
 
 Office hours:
  * Brad: TBD
