@@ -1,4 +1,4 @@
-Lab reports are to be written in the style of jupyter notebook (Labs 1 and 2), or a scientific journal article (Lab 3).  Each student has to hand in their own lab report. Code and plots can be the same within a lab group; however, the description should be entirely your own.
+Lab reports are to be written in the style of jupyter notebook (Labs 1 and 2), or a scientific journal article for Lab 3.  Each student has to hand in their own lab report. Code and plots can be the same within a lab group; however, the description should be entirely your own.
 
 For both types of reports, the aim it to provide a complete description of your work.  Somebody who reads the report should be able to understand exactly what you did, and why you dit it, and (in principle) implement the same analysis steps and arrive at the same results.
 
