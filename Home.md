@@ -2,7 +2,7 @@ Welcome to the ASTR21200 wiki!
 
 Class time and place: 
 * Tuesday and Thursday, 5:00 - 6:20pm 
-* Kersten KPTC 101
+* Kersten KPTC 105
 
 Instructor: 
 * [Bradford Benson](https://kicp.uchicago.edu/~bbenson/Home.html)
@@ -10,12 +10,13 @@ Instructor:
 * Office: Eckhardt Research Center (ERC) 589
 
 TAs:
- * Eva Schultz
- * Will Rehmus
+ * Will Rehmus (willrehmus 'at' uchicago.edu) 
+ * Eva Schultz (evasch1 'at' uchicago.edu) 
 
 Office hours:
- * Brad: TBD
- * Marc: TBD
+ * Brad: Thursday 1-2pm (ERC 589)
+ * Eva: TBD
+ * Will: TBD
 
 Knowledgeable People for SEO and this class:
  * [Dr. Marc Berthoud](https://astrophysics.uchicago.edu/people/profile/marc-berthoud/) (berthoud 'at' astro.uchicago.edu) - Research Engineer for SEO
