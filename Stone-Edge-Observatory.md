@@ -16,7 +16,7 @@ Additional information on the SEO telescope, the CCD camera (Proline PL230) and 
 
 ## SEO Observing Calendar
 
-To add the SEO calendar to your own calendar, use this link! https://calendar.google.com/calendar/u/0/r?cid=vembf65n57a0k0a2iqe7k453lo@group.calendar.google.com
+To add the SEO calendar to your own calendar, use this link! https://calendar.google.com/calendar/u/0/r?cid=vembf65n57a0k0a2iqe7k453lo@group.calendar.google.com or view the calendar on the [SEO Events page](https://voices.uchicago.edu/stoneedgeobservatory/events).
 
 ## Downloading Data from SEO
 
@@ -26,7 +26,7 @@ Most of the data is on the [Stars Server](https://stars.uchicago.edu/). Informa
 
 The Stoneedge Observatory telescope data is available:
 * For **Live** observations: This is where you find files observed with on the Slack channels Itzamna / Ixchel.
-  * On the FITS viewer under [stars.uchicago.edu/fitsview26](http://stars.uchicago.edu/fitsview26) . There is a FITS viewer for each year for which there's data
+  * On the FITS viewer under [stars.uchicago.edu/fitsview26](http://stars.uchicago.edu/fitsview26). There is a FITS viewer for each year for which there's data
   * As raw and reduced files under [stars.uchicago.edu/images/StoneEdge/0.5meter](http://stars.uchicago.edu/images/StoneEdge/0.5meter/)
   * If you log in (see information above) under /data/images/StoneEdge/0.5meter/Year/Date/Observation/File.fits
   * [Info on Observations](https://stars.uchicago.edu/images/Temp/Users/al/get_info/) has graphs on objects / bands and data quality for each night.
