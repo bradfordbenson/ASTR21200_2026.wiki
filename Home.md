@@ -14,9 +14,10 @@ TAs:
  * Eva Schultz (evasch1 'at' uchicago.edu) 
 
 Office hours:
+ * Marc: Tuesday 230-330pm (ERC 524)
+ * Eva: Wednesday 530-630pm (ERC 583)
  * Brad: Thursday 1-2pm (ERC 589)
- * Eva: TBD
- * Will: TBD
+ * Will: Friday 3-4pm (ERC 583)
 
 Knowledgeable People for SEO and this class:
  * [Dr. Marc Berthoud](https://astrophysics.uchicago.edu/people/profile/marc-berthoud/) (berthoud 'at' astro.uchicago.edu) - Research Engineer for SEO
