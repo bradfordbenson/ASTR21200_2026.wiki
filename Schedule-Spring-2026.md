@@ -1,7 +1,7 @@
 |Week| Date        | Topic           | Lecture     | Homework / Lab | Tutorial | 
 |:-: |:----------- |:--------------- |:------------ |:---------      | :--------- | 
 | 1  |Mar-24 | Intro to Astro Observing        | [Lect-1](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Lectures/2026_ASTR21200_Lecture1.pdf) | [HW-1, Due Mar-31](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Homework/ASTR21200_HW1.pdf)   | [Python-1: Visibility](https://docs.astropy.org/en/stable/coordinates/example_gallery_plot_obs_planning.html) |
-|    |Mar-26 | Practical Observing             | [Lect-2] |           |  |
+|    |Mar-26 | Practical Observing             | [Lect-2](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Lectures/2026_ASTR21200_Lecture2.pdf) |           |  |
 | 2  |Mar-31 | CCDs and Astronomical Images    | [Lect-3] | [HW-2, Due Apr-7]       | [Python-2: CCD Images](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Tutorials/FITS%20images%20in%20python.ipynb) |
 |    |Apr-2 | Intro to Stone Edge             | [Lect-4] |           | [Python-3: Astropy Fits](https://learn.astropy.org/tutorials/FITS-images.html)  |
 | 3  |Apr-7 | Intro to Labs and Lab1   | [Lect-5]| [Lab-1, Due Apr-21]       | [SEO Cheat Sheet](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Labs/ASTR21200_SEO_Cheat_Sheet.pdf)  |
