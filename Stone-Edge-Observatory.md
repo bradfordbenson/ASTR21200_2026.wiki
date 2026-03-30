@@ -47,11 +47,6 @@ You have FTP and WGET access to STARS. You can find details on using this interf
 ### Access through FTP Clients
 You can use [Cyberduck](https://cyberduck.io/download/) (Mac) or [WinSCP](https://winscp.net/eng/index.php) (Windows) to access the files via FTP. It's anonymous loging and you can only download files, not upload files to Stars.
 
-* For **Queue** observations:
-  * On the FITS viewer under [stars.uchicago.edu/queue](http://stars.uchicago.edu/queue)
-  * As raw files under [stars.uchicago.edu/images/queue](http://stars.uchicago.edu/images/queue/)
-  * If you log in (see information above) under /data/images/queue/username/observation/File.fits
-
 ## Reducing SEO Data
 
 The SEO data is automatically reduced using the [SEO Image Pipeline](https://sites.google.com/a/starsatyerkes.net/yerkesprojects/projects/image-pipeline). Additional information on the pipeline and how to run it is in the [Pipeline User Manual](https://sites.google.com/a/starsatyerkes.net/yerkesprojects/projects/image-pipeline/pipe-development).
