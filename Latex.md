@@ -12,7 +12,7 @@ These are installed on the computers in the Astro Computing Lab.
 
 ### An example
 
-An example LaTeX document is [example.tex](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Documents/example.tex) in this repository, along with [references.bib](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Documents/references.bib) as example references file.  You will also need [2021_01_SPT_maps_sources_v2.jpg](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Documents/2021_01_SPT_maps_sources_v2.jpg) and [aastex631.cls](https://journals.aas.org/wp-content/uploads/2021/02/aastex631.cls) to compile without errors.
+An example LaTeX document is [example.tex](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Documents/example.tex) in this repository, along with [references.bib](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Documents/references.bib) as example references file.  You will also need [2021_01_SPT_maps_sources_v2.jpg](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Documents/2021_01_SPT_maps_sources_v2.jpg) and [aastex631.cls](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Documents/aastex631.cls) also [here](https://journals.aas.org/wp-content/uploads/2021/02/aastex631.cls) to compile without errors.
 
 ### Running locally
 
