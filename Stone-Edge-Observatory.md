@@ -22,21 +22,14 @@ To add the SEO calendar to your own calendar, use this link! https://calendar.go
 
 Most of the data is on the [Stars Server](https://stars.uchicago.edu/). Information on the file organization on the stars server is on the Project page under [Guide to the Stars Server](https://sites.google.com/a/starsatyerkes.net/yerkesprojects/tools/campus-server/guide-to-the-stars-server).
 
-### SEO Telescope Data
+### Access through STARS FITS Viewer / Direct Download of Images
 
 The Stoneedge Observatory telescope data is available:
 * For **Live** observations: This is where you find files observed with on the Slack channels Itzamna / Ixchel.
-  * On the FITS viewer under [stars.uchicago.edu/fitsview26](http://stars.uchicago.edu/fitsview26). There is a FITS viewer for each year for which there's data
+  * On the FITS viewer under [stars.uchicago.edu/fitsview26](http://stars.uchicago.edu/fitsview26). There is a FITS viewer for each year for which there's data such as [stars.uchicago.edu/fitsview25](https://stars.uchicago.edu/fitsview25)
   * As raw and reduced files under [stars.uchicago.edu/images/StoneEdge/0.5meter](http://stars.uchicago.edu/images/StoneEdge/0.5meter/)
-  * If you log in (see information above) under /data/images/StoneEdge/0.5meter/Year/Date/Observation/File.fits
-  * [Info on Observations](https://stars.uchicago.edu/images/Temp/Users/al/get_info/) has graphs on objects / bands and data quality for each night.
-
-### Access through STARS FITS Viewer / Direct Download of Images
-
-Primary options for download & viewing images: 
-* Access FITS Viewer at: [stars.uchicago.edu/fitsview26](https://stars.uchicago.edu/fitsview26)
-   * Note: previous years fits are viewable by changing last two digits above, e.g., 2025 is at [stars.uchicago.edu/fitsview25](https://stars.uchicago.edu/fitsview25)
-* Access the raw folder structure at: [stars.uchicago.edu/images/StoneEdge/0.5meter/2026](http://stars.uchicago.edu/images/StoneEdge/0.5meter/2026/)
+    * The data is stored under /data/images/StoneEdge/0.5meter/Year/Date/Observation/FileREDSTATUS.fits.
+<!--  * [Info on Observations](https://stars.uchicago.edu/images/Temp/Users/al/get_info/) has graphs on objects / bands and data quality for each night. -->
 * Download entire folders:
   * Use WGET as described in [Guide to the Stars Server -> Remote Access / File Transfer](https://sites.google.com/a/starsatyerkes.net/yerkesprojects/tools/campus-server/guide-to-the-stars-server).
   * From python use [SEO UChicago > Pipeline > DataDownload.ipynb](https://drive.google.com/file/d/1PXDaOjAe5TLqUqrWNtlWcVNzUQEIS78s/view?usp=sharing): Open the ipynp with google colab or download it to your computer and run it there.
