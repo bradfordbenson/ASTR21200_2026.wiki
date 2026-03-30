@@ -12,7 +12,7 @@ These are installed on the computers in the Astro Computing Lab.
 
 ### An example
 
-An example LaTeX document is [example.tex](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/example.tex) in this repository, along with [references.bib](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/references.bib) as example references file.  You will also need [sofi_composite_2_crop.jpg](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/sofi_composite_2_crop.jpg) and [aastex631.cls](https://journals.aas.org/wp-content/uploads/2021/02/aastex631.cls) to compile without errors.
+An example LaTeX document is [example.tex](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Documents/example.tex) in this repository, along with [references.bib](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Documents/references.bib) as example references file.  You will also need [2021_01_SPT_maps_sources_v2.jpg](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Documents/2021_01_SPT_maps_sources_v2.jpg) and [aastex631.cls](https://journals.aas.org/wp-content/uploads/2021/02/aastex631.cls) to compile without errors.
 
 ### Running locally
 
@@ -23,11 +23,11 @@ bibtex example
 pdflatex example.tex
 pdflatex example.tex
 ```
-Running multiple times is necessary to correctly place all the references - something that LaTeX can automatically keep track of.  On the lab computers, you can view the resulting pdf file using ``evince`` or ``okular``.
+Running multiple times is necessary to correctly place all the references - something that LaTeX can automatically keep track of.  On Linux systems, you can sometimes view the resulting pdf file using ``evince`` or ``okular``.
 
 ### More examples
 
-A fairly extensive example file specifically for the AASTeX package is [sample61.tex](https://github.com/anjavdl/PHY517_AST443/blob/master/documents/sample61.tex).
+A fairly extensive example file specifically for the AASTeX package is [sample61.tex](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Documents/sample61.tex).
 
 These are only example files to get you started; there is a lot of information on LaTeX on the web, e.g.
 https://www.latex-project.org/
