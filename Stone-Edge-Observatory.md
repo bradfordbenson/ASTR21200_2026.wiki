@@ -3,12 +3,13 @@
 **Table of Contents**
 
 * [Stone Edge Observatory](#stone-edge-observatory)
+** [Scheduling on SEO here](https://voices.uchicago.edu/stoneedgeobservatory/)
 * [SEO Observing Calendar](#seo-observing-calendar)
 * [Downloading Data from SEO](#downloading-data-from-seo)
 * [Reducing SEO Data](#reducing-seo-data)
 
 This is THE main telescope you will use in this course. Information on the telescope is at
-[Stone Edge Observatory](https://sites.google.com/a/starsatyerkes.net/yerkesprojects/tools/telescope-upgrades/stone-edge-observatory): 
+[Stone Edge Observatory](https://voices.uchicago.edu/stoneedgeobservatory/): 
 
 This page has links to all public pages including links to telescope information, data access and tutorials. You can find many of these links directly on the [Stars Server](https://stars.uchicago.edu/). We also have quick tutorials on using the [SEO Queue](https://drive.google.com/file/d/1pWLwPDZ95uVbh-JK2Xly51SlvHkxiV-I/view?usp=drive_link) instructions and for real time observing on [SEO Slack](https://stoneedgeobservatory.slack.com/) the [Hitchhiker's Guide to SEO Observing](https://voices.uchicago.edu/stoneedgeobservatory/2023/06/12/a-hitchhikers-guide-to-seo-observing-by-katya-gozman/) or the shorter [SEO Slack guide](https://drive.google.com/file/d/1wYpaBjvPU214CSRJ8SVY_FXJQYpMt8Hz/view?usp=drive_link).
 
