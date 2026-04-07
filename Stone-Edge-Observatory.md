@@ -3,7 +3,7 @@
 **Table of Contents**
 
 * [Stone Edge Observatory](#stone-edge-observatory)
-**[Scheduling on SEO here](https://voices.uchicago.edu/stoneedgeobservatory/)
+* [Scheduling Observations on SEO](https://voices.uchicago.edu/stoneedgeobservatory/)
 * [SEO Observing Calendar](#seo-observing-calendar)
 * [Downloading Data from SEO](#downloading-data-from-seo)
 * [Reducing SEO Data](#reducing-seo-data)
