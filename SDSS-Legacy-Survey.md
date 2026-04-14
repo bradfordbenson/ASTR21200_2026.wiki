@@ -41,4 +41,10 @@ for hdulist in imgs:
 
 ## Get a JPG
 
+An example downloading a 2048 by 2048 pixel image at native 0.262 arcsec per pixel resolution of the Legacy Survey around M87, a giant elliptical galaxy in the Virgo cluster. 
+
+\url{https://www.legacysurvey.org/viewer/jpeg-cutout?ra=187.7059\&dec=12.3911\&width=2048\&height=2048\&pixscale=0.262\&layer=ls-dr10}
+
 ## Download fits cutout
+
+\url{https://www.legacysurvey.org/viewer/fits-cutout?ra=187.7059\&dec=12.3911\&width=1024\&height=1024\&pixscale=0.262\&layer=ls-dr10\&bands=gri}
