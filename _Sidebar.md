@@ -22,4 +22,4 @@ Computing Resources
 * [Coadd or Stack Images](Coadd-Images)
 * [Image Add, Sub, Arithmetic](Image-Arithmetic)
 * [Awk and Sed](Awk-Sed)
-* [SDSS and Legacy Survey](SDSS and Legacy Survey)
+* [SDSS and Legacy Survey](SDSS-Legacy-Survey)
