@@ -12,8 +12,8 @@
 |    |Apr-23  | (Analysis and Help/Hack Session) |  |           | |
 | 6  |Apr-28  | (Analysis and Help/Hack Session) |  |           |  |
 |    |Apr-30  | (Analysis and Help/Hack Session) |  |           | |
-| 7  |May-5 | Intro to Lab 3, Project Ideas  | [Lect-8] |  Lab-3, Due Friday May-23     | |
-|    |May-7 | (Analysis and Help/Hack Session)    |  |           | |
+| 7  |May-5 | Intro to Lab 3, Project Ideas  | [Lect-8] |  Lab-3, Due Friday May-22     | |
+|    |May-7 | (Analysis and Help/Hack Session)   |  |           | |
 | 8  |May-12 | (Analysis and Help/Hack Session) |  |           | |
 |    |May-14 | (Analysis and Help/Hack Session)    |  |           | |
 | 9  |May-19  | Scientific Presentation   |         | |
