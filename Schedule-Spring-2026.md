@@ -8,7 +8,7 @@
 |    |Apr-9 | (Analysis and Help/Hack Session)|  |           | [Python-4: RGB Images](https://docs.astropy.org/en/stable/visualization/rgb.html) |
 | 4  |Apr-14| (Analysis and Help/Hack Session) | [Lect-6](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Lectures/2026_ASTR21200_Lecture6_Goodness_of_Fit.pdf) | [HW-3, Due Apr-28](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Homework/ASTR21200_HW3.pdf)      | [Python-5: Gaussian Fits](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Tutorials/Distributions_ConfidenceIntervals_Gaussfit.ipynb) |
 |    |Apr-16 | (Analysis and Help/Hack Session) | | |           |
-| 5  |Apr-21 | Intro to Lab2, More Statistics | [Lect-7] | [Lab-2, Due May-7]     | |
+| 5  |Apr-21 | Intro to Lab2, More Statistics | [Lect-7](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Lectures/2026_ASTR21200_Lecture7.pdf) | [Lab-2, Due May-7](https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Labs/ASTR21200_Lab2.pdf)     | |
 |    |Apr-23  | (Analysis and Help/Hack Session) |  |           | |
 | 6  |Apr-28  | (Analysis and Help/Hack Session) |  |           |  |
 |    |Apr-30  | (Analysis and Help/Hack Session) |  |           | |
