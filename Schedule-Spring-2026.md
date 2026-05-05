@@ -18,5 +18,5 @@
 |    |May-14 | (Analysis and Help/Hack Session)    |  |           | |
 | 9  |May-19  | Scientific Presentation   |         | |
 |    |May-21  | (Help / Hack, Science Presentation) |  |            | |
-| 10 | May-28 | Final Group Presentations: 1-3pm    |  |           | |
+| 10 | May-28 | Final Group Presentations: 1-3pm in ERC401    |  |           | |
 | | |    |  |           | |
