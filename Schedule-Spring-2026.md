@@ -17,6 +17,6 @@
 | 8  |May-12 | (Analysis and Help/Hack Session) |  |           | |
 |    |May-14 | (Analysis and Help/Hack Session)    |  |           | |
 | 9  |May-19  | Scientific Presentation   |         | |
-|    |May-21  | (Help / Hack, Science Presentation) |  |            | |
+|    |May-21  | Help/Hack and (Science Presentation)(https://github.com/bradfordbenson/ASTR21200_2026/blob/main/Lectures/2026_ASTR21200_Lecture9_Class_Presentations.pdf) |  |            | |
 | 10 | May-28 | Final Group Presentations: 1-3pm in ERC401    |  |           | |
 | | |    |  |           | |
