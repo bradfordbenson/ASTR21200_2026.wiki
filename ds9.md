@@ -43,3 +43,7 @@ Found under "Analysis". Lets you load up an object catalog generated e.g. by Sou
 ### Frame
 
 Manages how to display multiple images. A particularly useful feature is "Lock->Frame", which you can use to match up two images according to their world coordinate system (WCS).
+
+### Make RGB Image
+
+DS9 can generate RGB images. You need 3 .FITS files, load them by following the instructions at [ds9.si.edu/doc/user/rgb](https://ds9.si.edu/doc/user/rgb/index.html) - go to "B. From the DS9 GUI" for details.
